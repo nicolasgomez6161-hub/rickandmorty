@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="contenedor" class="contenedor"></div>
+</body>
+<script>
+    const personaje = JSON.parse(localStorage.getItem("Favorito"));
+    const contenedor = document.getElementById("contenedor");
+    const tarjeta = document.createElement("div");
+    /*async function obtenerPersonajes() {
+    try {
+
+        const respuesta = await fetch("https://rickandmortyapi.com/api/character");
+
+        const data = await respuesta.json();
+
+        console.log(data);
+        personajescompletos = data.results;
+        mostrar(data.results);
+        
+    } catch (error) {
+
+        console.log(error);
+
+    }
+}*/
+function mostrar(){
+    
+    tarjeta.innerHTML = `
+        <p>${personaje.name.toUpperCase()}</p>
+         <img class="imagen" src="${personaje.image}">
+        
+    `
+    tarjeta.style.display = "inline-block";
+    tarjeta.style.padding = "30px"
+    tarjeta.style.border = "10px solid rgb(27, 27, 27)"
+    contenedor.appendChild(tarjeta);
+    }
+    mostrar();
+</script>
+</html>
