@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+.darkk{
+  background: linear-gradient(to bottom, rgb(37, 37, 37), rgb(26, 25, 25));
+    
+}
+.themelight{
+    background-color: rgb(205, 224, 182);
+}
+.dark{
+    background: none;
+    height: 50px;
+    width: 50px;
+}
+.light{
+    background: none;
+    height: 50px;
+    width: 50px;;
+}
+h1 {
+  color: #fff;
+  text-shadow:
+    0 0 5px rgb(34, 167, 34),
+    0 0 10px rgb(34, 167, 34),
+    0 0 20px rgb(34, 167, 34),
+    0 0 40px rgb(34, 167, 34);
+}
+p{
+  font-family: "Archivo Black", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+}
+.imagen{
+    border-radius: 30px;
+    box-shadow: 0 10px 22px rgba(0,0,0,0.4);
+    transition: 0.3s;
+    
+
+}
+.imagen:hover{
+    transform: scale(1.08);
+}
+.b{
+    color: #fff;
+    text-shadow:
+    0 0 5px rgb(34, 167, 34),
+    0 0 10px rgb(34, 167, 34),
+    0 0 20px rgb(34, 167, 34),
+    0 0 40px rgb(34, 167, 34);
+}
+.fav{
+    font-size: 30px;
+    padding: 12px;
+    background: none;
+    margin-left: 13px;
+    border: 0;
+    transition: 0.3s ease-in-out;
+}
+.fav:hover{
+    transform: scale(1.4);
+}
+.det{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: large;
+    background-color: rgb(89, 89, 187);
+    color: white;
+    border: 1px;
+    width: 70px;
+    height: 40px;
+    transition: 0.3s ease-out;
+    border-radius: 10px;
+}
+.det:hover{
+    transform: scale(1.3);
+}
